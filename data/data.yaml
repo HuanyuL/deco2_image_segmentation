@@ -1,8 +1,12 @@
+train: Train.txt
+val: Validation.txt
 names:
-  0: wood
-  1: windows
+  0: windows
+  1: wooden floor
   2: green panel
   3: lights
-path: D:\deco2_image_segmentation
-train: D:\deco2_image_segmentation\data\train.txt
-val: D:\deco2_image_segmentation\data\val.txt
+  4: walls
+  5: ceiling
+  6: human
+  7: furnitures
+path: D:\deco2_image_segmentation\data

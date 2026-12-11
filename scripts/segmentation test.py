@@ -2,7 +2,7 @@ from ultralytics import YOLO
 import time
 
 # Load your trained model
-model = YOLO(r"D:\\deco2_image_segmentation\\runs\\runs\\deco2_segmentation-5\\weights\\best.pt")
+model = YOLO(r"D:\\deco2_image_segmentation\\runs\\runs\\deco2_segmentation_Irish-Demo-s\\weights\\best.pt")
 
 start = time.time()
 
@@ -10,11 +10,12 @@ results = model.predict(
     source=r"C:\\Users\\rl_iaac\\Downloads\\YOLO_test\\for segmentation test",          # Folder containing your 4000 images
     imgsz=640,
     device=0,                           # GPU
-    conf=0.25,
+    conf=0.35,
+    classes=[ 0, 1, 2, 3, 4],  # 0: windows, 1: wooden floor, 2: green panel, 3: lights, 4: walls, 5: ceiling, 6: human, 7: furnitures
     save=True,
     stream=True,
     project=r"C:\\Users\\rl_iaac\\Downloads\\YOLO_test\\YOLO_Results",         # Output directory
-    name="Facade_Test",                 # Creates F:\YOLO_Results\Facade_Test
+    name="Irish-Demo-test-3s",                 # Creates F:\YOLO_Results\Facade_Test
     exist_ok=True                       # Reuse the folder if it already exists
 )
 

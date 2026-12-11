@@ -27,7 +27,7 @@ def extract_and_rename_frames(source_dir, dest_dir, n=10):
     print(f"\nFinished! Extracted {count} continuous frames to '{dest_dir}'.")
 
 
-source_folder = "C:\\Work\\irishdemo\\images"
-destination_folder = "images_origin"
+source_folder = "E:\\DECO2_ScanningData_Graz_demo\\Data_Retrieve from rosbags\\apartment_3\\full_scan_bag\\Colmap\\images"
+destination_folder = "E:\\DECO2_ScanningData_Graz_demo\\Data_Retrieve from rosbags\\apartment_3\\extracted images"
 
 extract_and_rename_frames(source_folder, destination_folder, n=30)
